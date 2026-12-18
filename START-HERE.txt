@@ -1,0 +1,31 @@
+QC INTERFACE - ONE-CLICK START
+==============================
+
+1. Install Python 3.9 or newer (once): https://www.python.org/downloads/
+   (Windows: tick "Add python.exe to PATH" in the installer.)
+
+2. Double-click:
+     Windows : Start QC Interface.bat
+     macOS   : Start QC Interface.command
+               (first time: right-click > Open, to get past Gatekeeper)
+     Linux   : ./"Start QC Interface.command"
+
+   The first run needs internet. It sets up everything by itself:
+   private Python environment, dependencies, database, admin account.
+   Then your browser opens at http://127.0.0.1:8080
+
+3. First sign-in: username "admin". The generated password is shown in the
+   window and saved in data\FIRST_LOGIN.txt. Change it, then delete that file.
+
+Later runs just start the app (a few seconds). Keep the window open while
+using it; close it to stop.
+
+Installed version (no Python needed): see BUILD-INSTALLER.md to make the setup .exe.
+
+Try it with fake data first:  "Start QC Interface (Demo).bat/.command"
+(demo password is public - never use demo mode for real data).
+
+Forgot the admin password (or locked out):  python launcher.py --reset-password
+   (Windows: open a command window in this folder and run: py launcher.py --reset-password)
+Your data lives in the "data" folder - back it up regularly.
+Step-by-step help: USER-GUIDE.md      Technical reference: README.md
